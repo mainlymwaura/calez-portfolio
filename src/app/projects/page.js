@@ -9,7 +9,7 @@ export default function Projects() {
             <img src="/Screenshot (1).png" alt="Project 1" className="w-64 h-64 object-cover rounded-lg mb-2" />
              
           </li>
-          <li></li>
+        
         </ul>
       </p>
     </main>
